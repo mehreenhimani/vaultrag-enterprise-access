@@ -128,4 +128,4 @@ lib/rag.js              (corpus, users, permission filter, ranking, leak tests)
 scripts/test-rag.mjs    (npm test)
 README.md
 ```
-Not deployed — local/portfolio build only until explicitly approved.
+Live demo (labelled mock mode, fictional demo data): https://vaultrag-enterprise-access.vercel.app
